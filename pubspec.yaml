@@ -1,0 +1,45 @@
+name: ayaz_descon
+description: "A Flutter project for Dam Construction Tracking."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # UI & Styling
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.5.0
+  # Database & Storage
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  shared_preferences: ^2.2.2
+  # PDF & Sharing
+  pdf: ^3.11.0
+  path_provider: ^2.1.2
+  share_plus: ^10.0.2
+  # Utilities & Media
+  image_picker: ^1.0.7
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/app_icon.png" # FIXED: Points directly to assets/
+  adaptive_icon_background: "#FFFFFF" # Changed to match the bright theme
+  adaptive_icon_foreground: "assets/app_icon.png" # FIXED
+
+flutter:
+  uses-material-design: true
+  # Ensure your assets folder is declared so Flutter can find your icons
+  assets:
+    - assets/ # FIXED: Removed the images/ subfolder
